@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import { absoluteUrl } from "@/lib/seo/page-metadata";
 import { PrivacyPolicyBody } from "./PrivacyContent";
 
-// Privacy policy. Written primarily to cover the pre-registration form that
-// used to live at /pack (email + minimal survey; sent via Brevo until the form was removed).
-// 2026-12-14: the Brevo sentences were removed from section 3 (PrivacyContent.tsx).
-// ⚠️ そのフォームは 2026-09-20 に下げました＝本文は当時のまま（PrivacyContent.tsx の頭注参照）。
+// Privacy policy. Originally written for the /pack pre-registration form (removed 2026-09-20, #1018).
+// 2026-12-14: the body now describes the site as it is (access analytics only) — see PrivacyContent.tsx.
 // Intentionally short and plain. Operator: 4px合同会社 (4px LLC). (#555, TASK-7)
 //
 // NOTE(KeEem): if you want a dedicated contact email on this page, add it in

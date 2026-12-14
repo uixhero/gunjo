@@ -1,11 +1,13 @@
 // Shared privacy-policy body (SSOT for the policy text). Excludes the
 // page-level container + <h1> (the /privacy page supplies its own). (#555)
 //
-// ⚠️ 本文は 2026年7月 のまま（先行登録フォームを前提に書かれています）。⭐ フォームそのものは
-//    2026-09-20 に下げました（#874 の PR）＝そのときリンクだけ外し、本文は一字も変えていません。
+// ⭐ 2026-12-14：本文を今のサイトに合わせました（👤KeEem 2026-12-14「gunjo の /privacy の古い節も直して」）。
+//    先行登録フォーム（/pack）は 2026-09-20 の #1018 で外し、メール配信もしていないため、
+//    はじめの文・1・2・4節からフォームと配信の前提を外しました。第3節の Brevo の文は #1075 で外しています。
+//    あわせて第3節の見出しを中身（第三者提供）に合わせ、第5節の「等」「ことがあります」を実際の2つに言い切りました。
+//    書いてよいのは、コードで確かめた実際の取得と外部サービスだけです（アクセス解析＝app/layout.tsx の
+//    Vercel Analytics と、NEXT_PUBLIC_GTM_ID があるときの Google Tag Manager 経由の GA4）。
 //    ⛔ ここの文面を勝手に書き換えないこと＝法務の文書で、書き直すかどうかは KeEem の判断です。
-// ⭐ 2026-12-14：「3. 外部サービスの利用」から Brevo の2文だけを外しました（👤KeEem 2026-12-13「両方直す」
-//    ＝new-4px DECISIONS.md）。預かる画面が無くなり、Brevo も使っていないため。ほかの節の本文は変えていません。
 
 export function PrivacyPolicyBody() {
     return (
@@ -14,50 +16,41 @@ export function PrivacyPolicyBody() {
             <p className="text-sm text-muted-foreground">最終更新：2026年12月14日</p>
 
             <p className="leading-relaxed text-muted-foreground">
-                4px合同会社（以下「当社」）は、GunjoUI（gunjo.jp、以下「本サイト」）における個人情報の取り扱いについて、以下のとおり定めます。本ポリシーは主に、本サイトの先行登録フォーム（
-                {/* ⛔ /pack へのリンクは張りません＝2026-09-20 にそのページを下げたので 404 です。
-                    文字としての `/pack` は本文の一部なので残してあります（上のコメント参照）。 */}
-                <code className="rounded bg-muted px-1 text-sm">/pack</code>
-                ）でお預かりする情報を対象とします。
+                4px合同会社（以下「当社」）は、GunjoUI（gunjo.jp、以下「本サイト」）における個人情報の取り扱いについて、以下のとおり定めます。
             </p>
 
             <section className="space-y-2">
                 <h2 className="text-xl font-semibold">1. 取得する情報</h2>
                 <p className="leading-relaxed text-muted-foreground">
-                    先行登録フォームでは、メールアドレスと、任意でお答えいただくアンケート（業界・目的・役割・いま困っていること）を取得します。それ以外に、本サイトの利用状況を把握するためのアクセス解析情報を取得することがあります（下記5.）。
+                    本サイトには、メールアドレスや氏名を入力する画面はありません。取得するのは、利用状況を把握するためのアクセス解析情報です（下記5.）。
                 </p>
             </section>
 
             <section className="space-y-2">
                 <h2 className="text-xl font-semibold">2. 利用目的</h2>
                 <p className="leading-relaxed text-muted-foreground">
-                    取得した情報は、次の目的にのみ利用します。
+                    取得した情報は、本サイトの利用状況の把握と改善にのみ利用します。
                 </p>
-                <ul className="list-disc space-y-1 pl-6 text-muted-foreground">
-                    <li>「AI指示書パック」のお届け</li>
-                    <li>新しいパック・新機能・関連サービスに関するお知らせの配信</li>
-                    <li>いただいたご回答をもとにした、提供内容の改善</li>
-                </ul>
             </section>
 
             <section className="space-y-2">
-                <h2 className="text-xl font-semibold">3. 外部サービスの利用</h2>
+                <h2 className="text-xl font-semibold">3. 第三者への提供</h2>
                 <p className="leading-relaxed text-muted-foreground">
                     当社は、上記の利用目的以外で個人情報を第三者に提供・販売することはありません。
                 </p>
             </section>
 
             <section className="space-y-2">
-                <h2 className="text-xl font-semibold">4. 配信停止・削除</h2>
+                <h2 className="text-xl font-semibold">4. 以前お預かりした情報の削除</h2>
                 <p className="leading-relaxed text-muted-foreground">
-                    メールの配信は、配信メール内の配信停止リンクからいつでも解除できます。登録情報の削除をご希望の場合は、下記のお問い合わせ窓口までご連絡ください。
+                    2026年9月まで本サイトにあった先行登録フォームでご登録いただいた情報の削除をご希望の場合は、下記のお問い合わせ窓口までご連絡ください。
                 </p>
             </section>
 
             <section className="space-y-2">
                 <h2 className="text-xl font-semibold">5. アクセス解析</h2>
                 <p className="leading-relaxed text-muted-foreground">
-                    本サイトでは、利用状況の把握のためにアクセス解析ツール（Vercel Analytics、Google Analytics 等）を利用することがあります。これらは個人を特定しない形で統計的に利用されます。
+                    本サイトでは、利用状況の把握のためにアクセス解析ツール（Vercel Analytics、Google Analytics）を利用しています。これらは個人を特定しない形で統計的に利用されます。
                 </p>
             </section>
 
