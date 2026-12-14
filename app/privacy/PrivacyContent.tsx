@@ -4,11 +4,14 @@
 // ⚠️ 本文は 2026年7月 のまま（先行登録フォームを前提に書かれています）。⭐ フォームそのものは
 //    2026-09-20 に下げました（#874 の PR）＝そのときリンクだけ外し、本文は一字も変えていません。
 //    ⛔ ここの文面を勝手に書き換えないこと＝法務の文書で、書き直すかどうかは KeEem の判断です。
+// ⭐ 2026-12-14：「3. 外部サービスの利用」から Brevo の2文だけを外しました（👤KeEem 2026-12-13「両方直す」
+//    ＝new-4px DECISIONS.md）。預かる画面が無くなり、Brevo も使っていないため。ほかの節の本文は変えていません。
 
 export function PrivacyPolicyBody() {
     return (
         <div className="space-y-8">
-            <p className="text-sm text-muted-foreground">最終更新：2026年7月</p>
+            {/* ⚠️ 最終更新の日付は仮＝PR を作った日。マージの日に直すこと。 */}
+            <p className="text-sm text-muted-foreground">最終更新：2026年12月14日</p>
 
             <p className="leading-relaxed text-muted-foreground">
                 4px合同会社（以下「当社」）は、GunjoUI（gunjo.jp、以下「本サイト」）における個人情報の取り扱いについて、以下のとおり定めます。本ポリシーは主に、本サイトの先行登録フォーム（
@@ -40,7 +43,7 @@ export function PrivacyPolicyBody() {
             <section className="space-y-2">
                 <h2 className="text-xl font-semibold">3. 外部サービスの利用</h2>
                 <p className="leading-relaxed text-muted-foreground">
-                    メールアドレスの管理とメールの配信には、メール配信サービス「Brevo」（Sendinblue SAS、フランス）を利用します。この目的の範囲で、お預かりした情報を同サービスに保管・処理します。当社は、上記の利用目的以外で個人情報を第三者に提供・販売することはありません。
+                    当社は、上記の利用目的以外で個人情報を第三者に提供・販売することはありません。
                 </p>
             </section>
 
